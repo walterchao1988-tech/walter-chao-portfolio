@@ -52,21 +52,21 @@ export default function App() {
     <main className="page">
       <section className="section hero">
         <div className="hero-copy">
-          <p className="eyebrow">Optimización operativa · Automatización · Rentabilidad</p>
+          <p className="eyebrow">Liderazgo de marketing · Marca · Producto digital</p>
           <h1>Walter Chao</h1>
           <h2>
-            Ayudo a PyMEs a vender más y operar mejor mediante procesos,
-            automatización y tecnología aplicada.
+            Estrategia de marketing con una mirada comercial y gestión basada en indicadores.
           </h2>
           <p className="lead">
-            Mi enfoque combina visión comercial, operación real, experiencia de
-            cliente y herramientas informáticas para transformar procesos
-            desordenados en operaciones más eficientes, medibles y rentables.
+            Soy especialista en marketing con una mirada comercial. Trabajo con objetivos claros y defino indicadores para cada etapa del embudo. Así detecto desvíos y diseño planes de acción alineados con la estrategia de la marca.
           </p>
 
           <div className="button-row">
             <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="button primary">
               Contactar por WhatsApp
+            </a>
+            <a href="#experiencia" className="button secondary">
+              Ver experiencia
             </a>
             <a href="#casos" className="button secondary">
               Ver casos reales
@@ -79,51 +79,87 @@ export default function App() {
         </div>
       </section>
 
-      <section className="section">
-        <p className="eyebrow">Propuesta de valor</p>
-        <h2 className="section-title">
-          No se trata sólo de implementar herramientas. Se trata de mejorar el negocio.
-        </h2>
-        <p className="lead section-lead">
-          Las soluciones que diseño usan sistemas, procedimientos y automatización
-          como medios para lograr impactos concretos: mejor relación con clientes,
-          menos carga operativa, decisiones más inteligentes y mayor rentabilidad.
-        </p>
+      <section id="experiencia" className="section">
+        <p className="eyebrow">Trayectoria profesional</p>
+        <h2 className="section-title">Liderazgo de equipos, marca y negocios digitales</h2>
+        <p className="lead section-lead">Mi experiencia en retail y emprendimientos combina estrategia, comunicación, análisis de mercado y experiencia del cliente.</p>
 
+        <article className="card case-card">
+          <p className="eyebrow">Aqua Natura · 2025 – actualidad</p>
+          <h3>Cofundador y administrador</h3>
+          <p className="lead case-lead">Gestiono el negocio, defino promociones y acciones de fidelización, coordino la atención y el reparto, y mejoro los procesos operativos.</p>
+          <div className="tags"><Tag>Fidelización</Tag><Tag>Promociones</Tag><Tag>Experiencia del cliente</Tag><Tag>Indicadores de venta</Tag></div>
+        </article>
+
+        <article className="card case-card">
+          <p className="eyebrow">C&amp;M Turismo · nov. 2023 – dic. 2025</p>
+          <h3>Fundador</h3>
+          <p className="lead case-lead">Diseñé propuestas turísticas y campañas de comunicación. Gestioné el marketing y la experiencia del cliente, desde la consulta hasta la contratación.</p>
+          <div className="tags"><Tag>Propuesta de valor</Tag><Tag>Comunicación</Tag><Tag>Experiencia del cliente</Tag></div>
+        </article>
+
+        <article className="card case-card">
+          <p className="eyebrow">Libertad S.A. · sep. 2021 – oct. 2025</p>
+          <h3>Líder de Negocios Digitales y Marca</h3>
+          <div className="experience-details">
+            <p><strong>Marca y posicionamiento.</strong> Coordiné planes y campañas de comunicación en tiendas, redes sociales y canales digitales. Evalué alcance, frecuencia e interacciones frente a los objetivos de marca.</p>
+            <p><strong>Marketing digital y performance.</strong> Administré presupuestos separados de branding y performance, con inversión en Google Ads y Meta Ads. Contrasté ROI y conversión global con las metas y, ante desvíos, profundicé con el equipo en los indicadores de cada etapa, desde impresiones y CTR hasta el pago aprobado.</p>
+            <p><strong>Mercado, producto y consumidor.</strong> Analicé tendencias, participación por categoría y subcategoría, pricing, ocasiones de consumo, motivadores y decisores de compra, frecuencia, ticket promedio, unidades por ticket y recompra para orientar propuestas de valor, promociones y mensajes.</p>
+            <p><strong>Gestión y rentabilidad.</strong> Evalué márgenes y elasticidad ante promociones, negocié con proveedores de productos y medios de pago, y articulé acciones con los equipos responsables.</p>
+          </div>
+          <div className="tags"><Tag>Branding</Tag><Tag>Performance</Tag><Tag>Marketing omnicanal</Tag><Tag>Investigación de mercado</Tag><Tag>Producto</Tag><Tag>KPIs</Tag></div>
+        </article>
+
+        <article className="card case-card">
+          <p className="eyebrow">Casa del Audio · ago. 2017 – sep. 2021</p>
+          <h3>Gerente de Marketing Digital, Contact Center y Ventas Online</h3>
+          <div className="experience-details">
+            <p><strong>Estrategia digital.</strong> Lideré Marketing Digital, gestioné presupuestos para Google Ads y Meta Ads y coordiné la comunicación orgánica en redes sociales, agencias e influencers.</p>
+            <p><strong>Gestión del embudo completo.</strong> Partí de la conversión global frente a la meta; analicé rendimiento de la comunicación, captación, seguimiento en CRM, atención y pago aprobado para identificar causas de desvíos y oportunidades de mejora.</p>
+            <p><strong>Liderazgo de equipos.</strong> Coordiné Marketing Digital, Contact Center y Ventas Online con objetivos e indicadores por etapa. Articulé campañas, lanzamientos y acciones de posicionamiento con proveedores.</p>
+          </div>
+          <div className="tags"><Tag>Dirección de marketing digital</Tag><Tag>CRM</Tag><Tag>Generación de demanda</Tag><Tag>Customer Experience</Tag><Tag>E-commerce</Tag></div>
+        </article>
+
+        <article className="card case-card">
+          <p className="eyebrow">Casa del Audio · ago. 2013 – ago. 2017</p>
+          <h3>Ventas, almacén, procesos y logística</h3>
+          <p className="lead case-lead">Evolucioné hacia funciones de operación, logística y mejora de procesos, construyendo una mirada integral del negocio.</p>
+        </article>
+      </section>
+
+      <section className="section">
+        <p className="eyebrow">Especialidades</p>
+        <h2 className="section-title">Marketing integral, desde la estrategia hasta la evaluación de resultados</h2>
         <div className="value-grid">
-          <ValueCard title="Mejor relación con clientes" text="Comunicación más clara, seguimiento automatizado, recordatorios, fidelización y una experiencia más ordenada." />
-          <ValueCard title="Menos carga operativa" text="Reducción de tareas repetitivas, errores manuales y procesos que consumen tiempo sin agregar valor." />
-          <ValueCard title="Valor agregado comercial" text="Promociones, programas de puntos, beneficios, comunicación segmentada y herramientas para retener clientes." />
-          <ValueCard title="Decisiones con datos" text="Reportes, tableros e información objetiva para decidir con menos intuición y más evidencia." />
-          <ValueCard title="Más ventas" text="Mejor seguimiento, menos oportunidades perdidas, procesos comerciales más claros y clientes mejor atendidos." />
-          <ValueCard title="Más rentabilidad" text="Operaciones más eficientes, mejor control, reducción de fricción y foco en actividades que generan resultado." />
+          <ValueCard title="Marca y posicionamiento" text="Estrategia de marca, propuesta de valor, plan de comunicación, contenidos y coherencia entre puntos de contacto. Alcance, frecuencia e interacciones como indicadores de marca." />
+          <ValueCard title="Marketing digital y performance" text="Definición de objetivos, segmentación, asignación de presupuesto y gestión estratégica de Google Ads y Meta Ads, coordinando a los especialistas y agencias responsables de la ejecución." />
+          <ValueCard title="Mercado y producto" text="Tendencias, participación, pricing, benchmark competitivo, análisis de categorías y diseño de propuestas de valor." />
+          <ValueCard title="Consumidor y experiencia" text="Ocasiones de consumo, motivadores y decisores, frecuencia de compra, ticket promedio, unidades por ticket y recompra. CRM y fidelización." />
+          <ValueCard title="Indicadores y optimización" text="ROI, conversión, alcance e interacciones según el objetivo. Diagnóstico del embudo completo y planes de acción específicos por etapa." />
+          <ValueCard title="Liderazgo y coordinación" text="Gestión de equipos, objetivos, presupuestos, prioridades, agencias y proveedores. Seguimiento continuo para ajustar acciones ante desvíos." />
         </div>
       </section>
 
       <section className="section">
-        <p className="eyebrow">Cómo trabajo</p>
-        <h2 className="section-title">
-          Diagnóstico, rediseño y herramientas al servicio del resultado.
-        </h2>
-
+        <p className="eyebrow">Metodología de gestión</p>
+        <h2 className="section-title">Del objetivo a la acción, con información objetiva</h2>
         <div className="value-grid process-grid">
-          <ValueCard title="1. Entender la operación" text="Relevo cómo funciona el negocio, dónde se pierde tiempo, qué tareas se repiten y qué información falta." />
-          <ValueCard title="2. Rediseñar procesos" text="Ordeno flujos comerciales y operativos para que sean más simples, medibles y escalables." />
-          <ValueCard title="3. Aplicar tecnología" text="Uso WordPress, WooCommerce, WhatsApp, QR, reportes, automatizaciones y herramientas digitales como soporte del proceso." />
-          <ValueCard title="4. Medir y mejorar" text="La solución debe dejar información clara para tomar decisiones y seguir optimizando el negocio." />
+          <ValueCard title="1. Definir el objetivo" text="Alinear la estrategia de marketing con las prioridades de la marca y del negocio. Establecer indicadores y metas medibles." />
+          <ValueCard title="2. Monitorear indicadores" text="Revisar primero los indicadores globales: ROI, conversión, alcance e interacciones, según el objetivo de la acción." />
+          <ValueCard title="3. Diagnosticar desvíos" text="Profundizar en las métricas de cada etapa del embudo, desde la comunicación hasta la conversión y fidelización, para identificar causas." />
+          <ValueCard title="4. Ajustar y evaluar" text="Diseñar planes de acción con responsables y prioridades; volver a medir para validar el impacto y seguir mejorando." />
         </div>
       </section>
 
       <section id="casos" className="section">
         <p className="eyebrow">Casos reales</p>
-        <h2 className="section-title">Transformaciones operativas y comerciales</h2>
+        <h2 className="section-title">Tecnología aplicada a la experiencia del cliente y al negocio</h2>
 
         <article className="card case-card">
           <h3>C&M Turismo</h3>
           <p className="lead case-lead">
-            Optimización de procesos para una operación turística con alta
-            complejidad: múltiples destinos, fechas, alojamientos, operadores
-            mayoristas, cobranzas, pagos y comunicación comercial.
+            Diseño de propuestas turísticas y mejora del recorrido del cliente: desde la presentación de alternativas de viaje y fechas hasta la contratación, cobranzas y seguimiento. Los sistemas respaldan la estrategia comercial y la experiencia.
           </p>
           <div className="tags">
             <Tag>Carga masiva</Tag>
@@ -144,9 +180,7 @@ export default function App() {
         <article className="card case-card">
           <h3>Aqua Natura</h3>
           <p className="lead case-lead">
-            Rediseño operativo de una distribuidora de agua para centralizar
-            ventas, reparto, stock, clientes, fidelización, comunicación por
-            WhatsApp, trazabilidad y reportes de gestión.
+            Gestión de la experiencia del cliente y fidelización en una distribuidora de agua: promociones, puntos, atención y seguimiento del reparto. Los reportes de ventas y la gestión de stock permiten organizar la operación y apoyar decisiones.
           </p>
           <div className="tags">
             <Tag>Operación comercial</Tag>
@@ -171,21 +205,31 @@ export default function App() {
       <section className="section">
         <p className="eyebrow">Herramientas</p>
         <h2 className="section-title">
-          Tecnología aplicada al negocio, no tecnología por sí misma.
+          Herramientas para gestionar, medir y mejorar.
         </h2>
         <p className="lead section-lead">
-          WordPress · WooCommerce · PHP · JavaScript · WhatsApp API · Meta ·
-          Google Maps · QR · Automatización · Reportes · UX/UI · Meta Ads · Google Ads
+          Google Ads y Meta Ads (gestión estratégica) · Google Analytics · Excel avanzado · CRM · Email marketing · WordPress · WooCommerce · Automatización y reportes
         </p>
+      </section>
+
+      <section className="section">
+        <p className="eyebrow">Formación</p>
+        <h2 className="section-title">Aprendizaje continuo</h2>
+        <div className="value-grid">
+          <ValueCard title="SEO Specialist" text="Curso · Punto Rojo" />
+          <ValueCard title="Licenciatura en Administración" text="Universidad Nacional del Oeste (estudios incompletos)" />
+          <ValueCard title="Gestión Logística" text="Capacitarte" />
+          <ValueCard title="Despachante Operativo de Aeronaves" text="INAC" />
+        </div>
       </section>
 
       <section className="section contact-section">
         <p className="eyebrow">Contacto</p>
         <h2 className="section-title">
-          ¿Tu negocio necesita vender más, operar mejor y decidir con más información?
+          Conversemos sobre marketing, marca y crecimiento.
         </h2>
         <p className="lead section-lead">
-          Podemos revisar tu operación y detectar oportunidades concretas de mejora.
+          Estoy abierto a oportunidades de liderazgo de marketing y proyectos en los que pueda aportar estrategia, gestión por indicadores y experiencia de negocio.
         </p>
 
         <div className="button-row centered">
@@ -199,7 +243,7 @@ export default function App() {
       </section>
 
       <footer>
-        © {new Date().getFullYear()} Walter Chao · Optimización operativa y comercial para PyMEs.
+        © {new Date().getFullYear()} Walter Chao · Liderazgo de marketing, marca y producto digital.
       </footer>
     </main>
   );
