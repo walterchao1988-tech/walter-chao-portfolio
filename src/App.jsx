@@ -100,7 +100,7 @@ export default function App() {
 
         <article className="card case-card">
           <p className="eyebrow">Libertad S.A. · sep. 2021 – oct. 2025</p>
-          <h3>Líder de Negocios Digitales y Marca</h3>
+          <h3>Líder de Marketing y Negocios Digitales</h3>
           <div className="experience-details">
             <p><strong>Marca y posicionamiento.</strong> Coordiné planes y campañas de comunicación en tiendas, redes sociales y canales digitales. Evalué alcance, frecuencia e interacciones frente a los objetivos de marca.</p>
             <p><strong>Marketing digital y performance.</strong> Administré presupuestos separados de branding y performance, con inversión en Google Ads y Meta Ads. Contrasté ROI y conversión global con las metas y, ante desvíos, profundicé con el equipo en los indicadores de cada etapa, desde impresiones y CTR hasta el pago aprobado.</p>
