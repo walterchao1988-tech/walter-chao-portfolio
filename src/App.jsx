@@ -49,8 +49,24 @@ function ImageGrid({ images }) {
 
 export default function App() {
   return (
-    <main className="page">
-      <section className="section hero">
+    <div className="page">
+      <a className="skip-link" href="#perfil">Ir al contenido</a>
+      <header className="site-header">
+        <a className="wordmark" href="#perfil" aria-label="Walter Chao, inicio">
+          <span className="monogram" aria-hidden="true">WC</span>
+          <span>Walter Chao<small>Marketing &amp; Negocios</small></span>
+        </a>
+        <nav className="site-nav" aria-label="Secciones del portafolio">
+          <a href="#experiencia">Experiencia</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#metodologia">Metodología</a>
+          <a href="#casos">Proyectos</a>
+          <a href="#formacion">Formación</a>
+          <a className="nav-contact" href="#contacto">Contacto</a>
+        </nav>
+      </header>
+      <main>
+      <section id="perfil" className="section hero">
         <div className="hero-copy">
           <p className="eyebrow">Liderazgo de marketing · Marca · Producto digital</p>
           <h1>Walter Chao</h1>
@@ -79,8 +95,8 @@ export default function App() {
         </div>
       </section>
 
-      <section id="experiencia" className="section">
-        <p className="eyebrow">Trayectoria profesional</p>
+      <section id="experiencia" className="section experience-section">
+        <p className="eyebrow"><span className="section-num">01</span> Trayectoria profesional</p>
         <h2 className="section-title">Liderazgo de equipos, marca y negocios digitales</h2>
         <p className="lead section-lead">Mi experiencia en retail y emprendimientos combina estrategia, comunicación, análisis de mercado y experiencia del cliente.</p>
 
@@ -128,8 +144,8 @@ export default function App() {
         </article>
       </section>
 
-      <section className="section">
-        <p className="eyebrow">Especialidades</p>
+      <section id="especialidades" className="section specialties-section">
+        <p className="eyebrow"><span className="section-num">02</span> Especialidades</p>
         <h2 className="section-title">Marketing integral, desde la estrategia hasta la evaluación de resultados</h2>
         <div className="value-grid">
           <ValueCard title="Marca y posicionamiento" text="Estrategia de marca, propuesta de valor, plan de comunicación, contenidos y coherencia entre puntos de contacto. Alcance, frecuencia e interacciones como indicadores de marca." />
@@ -141,8 +157,8 @@ export default function App() {
         </div>
       </section>
 
-      <section className="section">
-        <p className="eyebrow">Metodología de gestión</p>
+      <section id="metodologia" className="section method-section">
+        <p className="eyebrow"><span className="section-num">03</span> Metodología de gestión</p>
         <h2 className="section-title">Del objetivo a la acción, con información objetiva</h2>
         <div className="value-grid process-grid">
           <ValueCard title="1. Definir el objetivo" text="Alinear la estrategia de marketing con las prioridades de la marca y del negocio. Establecer indicadores y metas medibles." />
@@ -152,9 +168,15 @@ export default function App() {
         </div>
       </section>
 
-      <section id="casos" className="section">
-        <p className="eyebrow">Casos reales</p>
-        <h2 className="section-title">Tecnología aplicada a la experiencia del cliente y al negocio</h2>
+      <section id="casos" className="section projects-section">
+        <p className="eyebrow"><span className="section-num">04</span> Tecnología aplicada al negocio</p>
+        <h2 className="section-title">Diseño y desarrollo de soluciones tecnológicas</h2>
+        <div className="project-intro">
+          <p className="lead">Además de liderar estrategias de marketing y negocios digitales, he diseñado y desarrollado soluciones tecnológicas aplicadas al negocio, partiendo de necesidades concretas de los clientes y de la operación.</p>
+          <p>Mi enfoque es conectar estrategia, procesos y tecnología: mejorar la experiencia del cliente, automatizar tareas, facilitar la gestión y disponer de información objetiva para la toma de decisiones.</p>
+          <div className="tags"><Tag>Experiencia del cliente</Tag><Tag>Automatización de procesos</Tag><Tag>Fidelización</Tag><Tag>Información para decidir</Tag></div>
+        </div>
+        <h3 className="examples-heading">Proyectos reales desarrollados</h3>
 
         <article className="card case-card">
           <h3>C&M Turismo</h3>
@@ -202,8 +224,8 @@ export default function App() {
         </article>
       </section>
 
-      <section className="section">
-        <p className="eyebrow">Herramientas</p>
+      <section id="herramientas" className="section tools-section">
+        <p className="eyebrow"><span className="section-num">05</span> Herramientas</p>
         <h2 className="section-title">
           Herramientas para gestionar, medir y mejorar.
         </h2>
@@ -212,8 +234,8 @@ export default function App() {
         </p>
       </section>
 
-      <section className="section">
-        <p className="eyebrow">Formación</p>
+      <section id="formacion" className="section education-section">
+        <p className="eyebrow"><span className="section-num">06</span> Formación</p>
         <h2 className="section-title">Aprendizaje continuo</h2>
         <div className="value-grid">
           <ValueCard title="SEO Specialist" text="Curso · Punto Rojo" />
@@ -223,8 +245,8 @@ export default function App() {
         </div>
       </section>
 
-      <section className="section contact-section">
-        <p className="eyebrow">Contacto</p>
+      <section id="contacto" className="section contact-section">
+        <p className="eyebrow"><span className="section-num">07</span> Contacto</p>
         <h2 className="section-title">
           Conversemos sobre marketing, marca y crecimiento.
         </h2>
@@ -242,9 +264,10 @@ export default function App() {
         </div>
       </section>
 
+      </main>
       <footer>
         © {new Date().getFullYear()} Walter Chao · Liderazgo de marketing, marca y producto digital.
       </footer>
-    </main>
+    </div>
   );
 }
